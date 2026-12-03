@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- DOCTYPE tells the browser this page uses modern HTML5 -->
+<html lang="en">
+<!-- lang="en" helps screen readers pronounce the text correctly -->
+<head>
+  <!-- charset UTF-8 lets the page show special characters correctly -->
+  <meta charset="UTF-8">
+  <!-- viewport makes the page fit phone screens (needed for responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KINDRED is a community forum for people living with rare diseases, their families, and caregivers in the Philippines.">
+  <!-- Each page has its own descriptive title (shown in the browser tab) -->
+  <title>KINDRED – A place to feel understood | Rare Disease Community Forum</title>
+  <!-- The ONE shared stylesheet used by all pages (no inline or internal CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ACCESSIBILITY: first Tab-stop lets keyboard users skip the menu -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== HEADER + NAVIGATION =====
+       Copy this same block to every page for consistent navigation. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="KINDRED home">
+        <!-- Inline SVG sprout icon. aria-hidden hides decoration from screen readers -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>
+        kindred
+      </a>
+      <!-- <nav> is a semantic element; aria-label names it for screen readers -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <!-- has-dropdown: the nested <ul> opens with CSS only (see style.css section 5) -->
+          <li class="has-dropdown">
+            <a href="community.html">Community &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="community.html">All communities</a></li>
+              <li><a href="forum.html">Forum</a></li>
+              <li><a href="success-stories.html">Success stories</a></li>
+              <li><a href="caregivers.html">Caregivers &amp; loved ones</a></li>
+              <li><a href="disease-info.html">Rare disease information</a></li>
+            </ul>
+          </li>
+          <li><a href="find-support.html">Find an advocate</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="guidelines.html">Our promise</a></li>
+        </ul>
+      </nav>
+      <ul class="header-actions">
+        <li><a href="login.html">Log in</a></li>
+        <li><a class="btn btn-primary" href="register.html">Join Kindred</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- <main> holds the unique content of the page. Only one <main> per page. -->
+  <main id="main-content">
+
+    <!-- ===== A. HERO SECTION =====
+         aria-labelledby connects the section to its heading for screen readers. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Different journeys. Shared understanding.</p>
+          <!-- Only ONE <h1> per page; later headings go h2, h3 in order -->
+          <h1 id="hero-title">A place to feel understood.</h1>
+          <p class="lead">Life with a rare or chronic illness can feel isolating. Find people who get it, share the everyday, and connect with advocates who can help you find your way.</p>
+          <div class="btn-row">
+            <!-- Buttons are real links, so they work without JavaScript -->
+            <a class="btn btn-primary" href="community.html">Find your community</a>
+            <a class="btn btn-secondary" href="about.html">How Kindred works</a>
+          </div>
+          <p class="small muted">Free to join. Come as you are. Share when you're ready.</p>
+        </div>
+        <div class="hero-image">
+          <!-- Add your image: images/hero-community.jpg (see media credits).
+               alt text describes the image for screen readers.
+               width/height stop the page from "jumping" while the image loads. -->
+          <img src="hero-community.jpg" width="640" height="480" alt="Three people of different ages smiling and talking together at an outdoor table.">
+          <!-- <blockquote> is the semantic element for a quote -->
+          <blockquote class="hero-quote">
+            <p>Some days, “me too” means everything.</p>
+            <small>A little understanding goes a long way.</small>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== B. PROMISE STRIP (3 short messages) ===== -->
+    <section class="promise-strip" aria-label="Our community promise">
+      <div class="container">
+        <ul class="promise-list">
+          <!-- Icons are decorative, so aria-hidden="true" -->
+          <li><span class="icon" aria-hidden="true">&#10003;</span><span><strong>People first. Always moderated.</strong><span class="small muted">Human care behind every community.</span></span></li>
+          <li><span class="icon" aria-hidden="true">&#9679;</span><span><strong>Your story, on your terms.</strong><span class="small muted">Use a screen name. Choose what to share.</span></span></li>
+          <li><span class="icon" aria-hidden="true">&hearts;</span><span><strong>Shared experience, not medical advice.</strong><span class="small muted">Support alongside your healthcare team.</span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== C. FIND YOUR PEOPLE ===== -->
+    <section class="section" aria-labelledby="people-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="people-title">Find your people.</h2>
+            <p class="muted">A shared diagnosis. A familiar feeling. A place to begin.</p>
+          </div>
+          <!-- FRONT-END DEMO: without a backend there is no live search.
+               The form sends the visitor to community.html. role="search" labels it for screen readers. -->
+          <form class="search-form" action="community.html" method="get" role="search">
+            <!-- Every form field needs a label. This one is visually hidden but still read aloud. -->
+            <label class="visually-hidden" for="community-search">Search a condition or community</label>
+            <input type="search" id="community-search" name="q" placeholder="Search a condition or community">
+            <button class="btn btn-primary" type="submit">Search</button>
+          </form>
+        </div>
+
+        <!-- 4 community cards. The whole card is a link. The #lupus etc. parts
+             jump to a matching section on community.html (built in Part 2). -->
+        <div class="grid-4">
+          <a class="community-card" href="community.html#lupus">
+            <h3>Lupus &amp; autoimmune</h3>
+            <p>Navigating the unpredictable, together.</p>
+            <p class="card-stats">2.4k members <strong>18 new conversations this week</strong></p>
+          </a>
+          <a class="community-card" href="community.html#mecfs">
+            <h3>ME/CFS &amp; long COVID</h3>
+            <p>A space to connect, at your own pace.</p>
+            <p class="card-stats">3.1k members <strong>24 new conversations this week</strong></p>
+          </a>
+          <a class="community-card" href="community.html#eds">
+            <h3>EDS &amp; hypermobility</h3>
+            <p>Shared experiences. A little less explaining.</p>
+            <p class="card-stats">1.8k members <strong>12 new conversations this week</strong></p>
+          </a>
+          <a class="community-card" href="community.html#chronic-pain">
+            <h3>Living with chronic pain</h3>
+            <p>The everyday, with people who understand.</p>
+            <p class="card-stats">4.2k members <strong>31 new conversations this week</strong></p>
+          </a>
+        </div>
+
+        <!-- Smaller category links ("chips") -->
+        <div class="chip-row">
+          <span class="muted small">Also here for you</span>
+          <a class="chip" href="community.html#rare-conditions">Rare conditions</a>
+          <a class="chip" href="community.html#seeking-diagnosis">Still seeking a diagnosis</a>
+          <a class="chip" href="caregivers.html">Caregivers &amp; loved ones</a>
+          <a class="link-arrow" href="community.html">Browse all communities &rarr;</a>
+        </div>
+        <!-- Honesty note: numbers are fictional -->
+        <p class="demo-note">Member and conversation counts are sample numbers for this student project.</p>
+      </div>
+    </section>
+
+    <!-- ===== D. THE EVERYDAY, SHARED + SIDEBAR =====
+         .discussion-layout is a 2-column grid: posts (left) and sidebar (right). -->
+    <section class="section bg-blue" aria-labelledby="everyday-title">
+      <div class="container discussion-layout">
+
+        <!-- LEFT COLUMN: discussion posts -->
+        <div>
+          <div class="section-head">
+            <div>
+              <h2 id="everyday-title">The everyday, shared.</h2>
+              <p class="muted">Honest questions. Small victories. A listening ear.</p>
+            </div>
+            <a class="btn btn-secondary" href="forum.html#start">Start a conversation +</a>
+          </div>
+
+          <!-- Tabs are normal links to sections of forum.html (no JavaScript).
+               aria-current="page" marks the active tab for screen readers + CSS styling. -->
+          <nav class="tabs" aria-label="Conversation filters">
+            <a href="forum.html" aria-current="page">Active conversations</a>
+            <a href="forum.html#newest">Newest</a>
+            <a href="forum.html#needs-reply">Needs a reply</a>
+          </nav>
+
+          <p class="welcome-note"><span><strong>New here? There's no right way to begin.</strong><br>Say hello, look around, or just listen. A note from our moderators.</span><a href="guidelines.html">Read more</a></p>
+
+          <!-- Each discussion is an <article>: a self-contained piece of content.
+               It repeats 3 times, so only the text changes. -->
+          <article class="post">
+            <div class="post-tags"><span class="chip">ME/CFS &amp; long COVID</span><span class="muted">Daily life</span></div>
+            <h3>What does a “small win” look like for you this week?</h3>
+            <p>Mine was sitting outside with my tea for ten minutes. Learning that small doesn't mean it doesn't count. I'd love to hear yours.</p>
+            <div class="post-meta">
+              <!-- Fictional username with initials avatar -->
+              <span><span class="avatar" aria-hidden="true">SS</span><strong>SundaySky</strong> &middot; 2 hours ago</span>
+              <span>24 replies &ndash; <a href="discussion.html">View discussion</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">EDS &amp; hypermobility</span><span class="muted">Appointments</span></div>
+            <h3>How do you prepare when there's so much to explain?</h3>
+            <p>I have my first appointment with a new specialist next week. What helps you organize your questions without feeling overwhelmed?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">FT</span><strong>FernAndTea</strong> &middot; 4 hours ago</span>
+              <span>16 replies &ndash; <a href="discussion.html">View discussion</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Living with chronic pain</span><span class="muted">Relationships</span></div>
+            <h3>Finding the words for friends who don't quite get it.</h3>
+            <p>I want to stay connected, but I keep cancelling plans. How do you talk about your limits while still making room for friendship?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">QG</span><strong>QuietlyGrowing</strong> &middot; 6 hours ago</span>
+              <span>9 replies &ndash; <a href="discussion.html">View discussion</a></span>
+            </div>
+          </article>
+
+          <p class="center"><a href="forum.html"><strong>Explore all conversations &rarr;</strong></a></p>
+          <p class="demo-note">All usernames and discussions on this page are fictional demonstration content.</p>
+        </div>
+
+        <!-- RIGHT COLUMN: <aside> = content related to the main content.
+             On phones the grid becomes 1 column, so this moves BELOW the posts. -->
+        <aside aria-label="Patient advocates and community safety">
+          <!-- Patient advocate card -->
+          <section class="side-card" aria-labelledby="advocate-title">
+            <p class="eyebrow">In your corner</p>
+            <h2 id="advocate-title">You don't have to figure it out alone.</h2>
+            <p>Patient advocates can help you prepare for visits, explore resources, and find your next step.</p>
+            <div class="advocate">
+              <!-- Add your image: images/advocate-maya.jpg (fictional demonstration profile) -->
+              <img src="advocate-maya.jpg" width="56" height="56" alt="Portrait of Maya Patel, a sample patient advocate.">
+              <p><strong>Maya Patel</strong><br>Patient advocate (sample profile)<br><span class="muted">Care navigation &middot; Visit preparation</span></p>
+            </div>
+            <a class="btn btn-primary" href="find-support.html">Explore patient advocates</a>
+            <p class="small side-note">Advocates offer guidance and support, not diagnosis or treatment. Maya is a fictional demonstration profile.</p>
+          </section>
+
+          <!-- Community safety card (links to the Guidelines page) -->
+          <section class="side-card plain" aria-labelledby="safety-title">
+            <h2 id="safety-title">A safer space to share.</h2>
+            <p class="small">Our guidelines put kindness, consent, and your privacy first.</p>
+            <!-- The check marks come from CSS (::before), not from this HTML -->
+            <ul class="safety-list">
+              <li>Screen names welcome</li>
+              <li>Report a concern on any post</li>
+              <li>Human moderators review reports</li>
+            </ul>
+            <a href="guidelines.html"><strong>Our community promise &rarr;</strong></a>
+          </section>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ===== E. FINAL INVITATION ===== -->
+    <section class="section" aria-labelledby="invite-title">
+      <div class="container">
+        <div class="invite">
+          <div>
+            <p class="eyebrow">Your pace. Your people.</p>
+            <h2 id="invite-title">There's room for you here.</h2>
+            <p>You don't need the right words, or even a diagnosis, to belong. Start with a look around. We'll be here when you're ready.</p>
+          </div>
+          <div class="invite-action">
+            <a class="btn btn-light" href="register.html">Join Kindred, it's free</a>
+            <small>A screen name is all you need to be seen.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER =====
+       Same on every page. Three link columns + logo/description. -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="KINDRED home">kindred</a>
+          <p class="small muted">A little less alone in life with a rare or chronic illness. Built around people, not conditions.</p>
+        </div>
+        <!-- Each column is a <nav> named by its own heading (aria-labelledby) -->
+        <nav aria-labelledby="foot-1">
+          <h2 id="foot-1">Find connection</h2>
+          <ul>
+            <li><a href="community.html">All communities</a></li>
+            <li><a href="find-support.html">Patient advocates</a></li>
+            <li><a href="forum.html">Community conversations</a></li>
+            <li><a href="disease-info.html">Learn about rare diseases</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-2">
+          <h2 id="foot-2">Feel at home</h2>
+          <ul>
+            <li><a href="about.html">How Kindred works</a></li>
+            <li><a href="guidelines.html">Community guidelines</a></li>
+            <li><a href="guidelines.html#accessibility">Help &amp; accessibility</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-3">
+          <h2 id="foot-3">Our commitment</h2>
+          <ul>
+            <li><a href="about.html">About Kindred</a></li>
+            <li><a href="guidelines.html#privacy">Privacy &amp; your data</a></li>
+            <li><a href="contact.html">Contact our team</a></li>
+            <li><a href="attribution.html">Media credits</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Required medical disclaimer -->
+      <p class="disclaimer">KINDRED provides general educational information and community support. It does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns. This community is not an emergency service. If you are in immediate danger, contact your local emergency services.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kindred. Together, in our own ways. Student project, University of Baguio HUMCOM1.</span>
+        <ul>
+          <li><a href="guidelines.html#privacy">Privacy</a></li>
+          <li><a href="guidelines.html#terms">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

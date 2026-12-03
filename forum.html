@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read active, newest, and unanswered conversations in the KINDRED rare disease community forum. Sample content for a student project.">
+  <title>Community Forum – Conversations | KINDRED</title>
+  <!-- Same shared stylesheet on every page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- HEADER + NAVIGATION (identical on every page; aria-current="page" marks where you are) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="KINDRED home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>
+        kindred
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li class="has-dropdown">
+            <a href="community.html">Community &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="community.html">All communities</a></li>
+              <li><a href="forum.html" aria-current="page">Forum</a></li>
+              <li><a href="success-stories.html">Success stories</a></li>
+              <li><a href="caregivers.html">Caregivers &amp; loved ones</a></li>
+              <li><a href="disease-info.html">Rare disease information</a></li>
+            </ul>
+          </li>
+          <li><a href="find-support.html">Find an advocate</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="guidelines.html">Our promise</a></li>
+        </ul>
+      </nav>
+      <ul class="header-actions">
+        <li><a href="login.html">Log in</a></li>
+        <li><a class="btn btn-primary" href="register.html">Join Kindred</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="forum-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Forum</nav>
+        <h1 id="forum-title">Community conversations</h1>
+        <p class="lead muted">Honest questions. Small victories. A listening ear.</p>
+        <!-- Tabs are links to the sections below (#active, #newest, #needs-reply) -->
+        <nav class="tabs" aria-label="Conversation filters">
+          <a href="#active">Active conversations</a>
+          <a href="#newest">Newest</a>
+          <a href="#needs-reply">Needs a reply</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section bg-blue">
+      <div class="container discussion-layout">
+
+        <!-- LEFT: lists of conversations -->
+        <div>
+          <p class="welcome-note"><span><strong>New here? There's no right way to begin.</strong><br>Say hello, look around, or just listen. Please read our <a href="guidelines.html">community guidelines</a> first.</span></p>
+          <p class="demo-note">All usernames and discussions are fictional demonstration content. Every "View discussion" link opens the sample thread.</p>
+
+          <h2 id="active" class="list-heading">Active conversations</h2>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">ME/CFS &amp; long COVID</span><span class="muted">Daily life</span></div>
+            <h3>What does a “small win” look like for you this week?</h3>
+            <p>Mine was sitting outside with my tea for ten minutes. Learning that small doesn't mean it doesn't count. I'd love to hear yours.</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">SS</span><strong>SundaySky</strong> &middot; 2 hours ago &middot; 24 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">EDS &amp; hypermobility</span><span class="muted">Appointments</span></div>
+            <h3>How do you prepare when there's so much to explain?</h3>
+            <p>I have my first appointment with a new specialist next week. What helps you organize your questions without feeling overwhelmed?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">FT</span><strong>FernAndTea</strong> &middot; 4 hours ago &middot; 16 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Living with chronic pain</span><span class="muted">Relationships</span></div>
+            <h3>Finding the words for friends who don't quite get it.</h3>
+            <p>I want to stay connected, but I keep cancelling plans. How do you talk about your limits while still making room for friendship?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">QG</span><strong>QuietlyGrowing</strong> &middot; 6 hours ago &middot; 9 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+
+          <h2 id="newest" class="list-heading">Newest</h2>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Still seeking a diagnosis</span><span class="muted">Introductions</span></div>
+            <h3>Hello, I'm new and a little nervous.</h3>
+            <p>I don't have a diagnosis yet, but I've been looking for people who understand. Is it okay if I just read for a while?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">MM</span><strong>MorningMoss</strong> &middot; 20 minutes ago &middot; 3 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Caregivers &amp; loved ones</span><span class="muted">Caring for yourself</span></div>
+            <h3>How do you make time for yourself as a caregiver?</h3>
+            <p>I look after my brother and I forget to rest. What small habits help you recharge?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">LL</span><strong>LanternLight</strong> &middot; 1 hour ago &middot; 5 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+
+          <h2 id="needs-reply" class="list-heading">Needs a reply</h2>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Rare conditions</span><span class="muted">Connection</span></div>
+            <h3>Is anyone else in the Philippines living with a very rare condition?</h3>
+            <p>I'd love to find people nearby to share experiences with. Any ideas on where to start looking for local groups?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">SW</span><strong>SeaglassWalker</strong> &middot; 5 hours ago &middot; 0 replies</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="find-support.html">Find support</a></span>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-tags"><span class="chip">Lupus &amp; autoimmune</span><span class="muted">Daily life</span></div>
+            <h3>Hard days: how do you tell your workplace or school?</h3>
+            <p>I want to be honest about my limits without oversharing. How have you handled this conversation?</p>
+            <div class="post-meta">
+              <span><span class="avatar" aria-hidden="true">PP</span><strong>PatientPebble</strong> &middot; 8 hours ago &middot; 1 reply</span>
+              <span class="post-actions"><a href="discussion.html">View discussion</a><a href="contact.html#report">Report a concern</a></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- RIGHT: start a conversation (front-end demo form) -->
+        <aside aria-label="Start a conversation and posting reminders">
+          <section class="side-card" id="start" aria-labelledby="start-title">
+            <h2 id="start-title">Start a conversation</h2>
+            <p class="small">This is a design demonstration. Without a server, posts cannot be saved, so the button takes you to the log in page.</p>
+            <!-- Every field has a visible <label>. "required" uses built-in browser validation (no JavaScript). -->
+            <form action="login.html" method="get">
+              <div>
+                <label for="post-title">Title</label>
+                <input type="text" id="post-title" name="title" required>
+              </div>
+              <div>
+                <label for="post-community">Community</label>
+                <select id="post-community" name="community" required>
+                  <option value="">Choose a community</option>
+                  <option>Lupus &amp; autoimmune</option>
+                  <option>ME/CFS &amp; long COVID</option>
+                  <option>EDS &amp; hypermobility</option>
+                  <option>Living with chronic pain</option>
+                  <option>Rare conditions</option>
+                  <option>Still seeking a diagnosis</option>
+                  <option>Caregivers &amp; loved ones</option>
+                </select>
+              </div>
+              <div>
+                <label for="post-message">Your message <span class="hint">(no need to share personal details)</span></label>
+                <textarea id="post-message" name="message" rows="5" required></textarea>
+              </div>
+              <div>
+                <label for="post-agree"><input type="checkbox" id="post-agree" name="agree" required>I have read the community guidelines</label>
+              </div>
+              <button class="btn btn-primary" type="submit">Log in to post</button>
+            </form>
+          </section>
+
+          <section class="side-card plain" aria-labelledby="remind-title">
+            <h2 id="remind-title">A safer space to share</h2>
+            <ul class="safety-list">
+              <li>Screen names welcome</li>
+              <li>Report a concern on any post</li>
+              <li>Human moderators review reports</li>
+            </ul>
+            <a href="guidelines.html"><strong>Read our community guidelines &rarr;</strong></a>
+          </section>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identical on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="KINDRED home">kindred</a>
+          <p class="small muted">A little less alone in life with a rare or chronic illness. Built around people, not conditions.</p>
+        </div>
+        <nav aria-labelledby="foot-1">
+          <h2 id="foot-1">Find connection</h2>
+          <ul>
+            <li><a href="community.html">All communities</a></li>
+            <li><a href="find-support.html">Patient advocates</a></li>
+            <li><a href="forum.html">Community conversations</a></li>
+            <li><a href="disease-info.html">Learn about rare diseases</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-2">
+          <h2 id="foot-2">Feel at home</h2>
+          <ul>
+            <li><a href="about.html">How Kindred works</a></li>
+            <li><a href="guidelines.html">Community guidelines</a></li>
+            <li><a href="guidelines.html#accessibility">Help &amp; accessibility</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-3">
+          <h2 id="foot-3">Our commitment</h2>
+          <ul>
+            <li><a href="about.html">About Kindred</a></li>
+            <li><a href="guidelines.html#privacy">Privacy &amp; your data</a></li>
+            <li><a href="contact.html">Contact our team</a></li>
+            <li><a href="attribution.html">Media credits</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="disclaimer">KINDRED provides general educational information and community support. It does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns. This community is not an emergency service. If you are in immediate danger, contact your local emergency services.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kindred. Together, in our own ways. Student project, University of Baguio HUMCOM1.</span>
+        <ul>
+          <li><a href="guidelines.html#privacy">Privacy</a></li>
+          <li><a href="guidelines.html#terms">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Log in to KINDRED, the rare disease community forum. Demonstration page for a student project.">
+  <title>Log In | KINDRED</title>
+  <!-- Same shared stylesheet on every page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- HEADER + NAVIGATION (identical on every page; aria-current="page" marks where you are) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="KINDRED home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>
+        kindred
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li class="has-dropdown">
+            <a href="community.html">Community &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="community.html">All communities</a></li>
+              <li><a href="forum.html">Forum</a></li>
+              <li><a href="success-stories.html">Success stories</a></li>
+              <li><a href="caregivers.html">Caregivers &amp; loved ones</a></li>
+              <li><a href="disease-info.html">Rare disease information</a></li>
+            </ul>
+          </li>
+          <li><a href="find-support.html">Find an advocate</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="guidelines.html">Our promise</a></li>
+        </ul>
+      </nav>
+      <ul class="header-actions">
+        <li><a href="login.html" aria-current="page">Log in</a></li>
+        <li><a class="btn btn-primary" href="register.html">Join Kindred</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section bg-tint" aria-labelledby="login-title">
+      <div class="auth-wrap">
+        <div class="auth-card">
+          <h1 id="login-title">Welcome back.</h1>
+          <p class="muted">Log in with your screen name. Share only what you choose.</p>
+          <p class="demo-note"><span class="badge">Demonstration</span> Without a server, nobody can really log in. This button opens a sample member profile instead.</p>
+
+          <!-- SECURITY NOTE: the password field has NO name attribute, so the browser never
+               puts it in the web address. Only the screen name is sent (to the sample profile). -->
+          <form action="profile.html" method="get">
+            <div>
+              <label for="login-name">Screen name</label>
+              <input type="text" id="login-name" name="screenname" autocomplete="username" required>
+            </div>
+            <div>
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" autocomplete="current-password" required>
+            </div>
+            <button class="btn btn-primary" type="submit">Log in</button>
+          </form>
+
+          <p class="small center">New to Kindred? <a href="register.html">Join Kindred, it's free</a></p>
+          <p class="small center"><a href="contact.html#feedback">Need help logging in?</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identical on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="KINDRED home">kindred</a>
+          <p class="small muted">A little less alone in life with a rare or chronic illness. Built around people, not conditions.</p>
+        </div>
+        <nav aria-labelledby="foot-1">
+          <h2 id="foot-1">Find connection</h2>
+          <ul>
+            <li><a href="community.html">All communities</a></li>
+            <li><a href="find-support.html">Patient advocates</a></li>
+            <li><a href="forum.html">Community conversations</a></li>
+            <li><a href="disease-info.html">Learn about rare diseases</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-2">
+          <h2 id="foot-2">Feel at home</h2>
+          <ul>
+            <li><a href="about.html">How Kindred works</a></li>
+            <li><a href="guidelines.html">Community guidelines</a></li>
+            <li><a href="guidelines.html#accessibility">Help &amp; accessibility</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="foot-3">
+          <h2 id="foot-3">Our commitment</h2>
+          <ul>
+            <li><a href="about.html">About Kindred</a></li>
+            <li><a href="guidelines.html#privacy">Privacy &amp; your data</a></li>
+            <li><a href="contact.html">Contact our team</a></li>
+            <li><a href="attribution.html">Media credits</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="disclaimer">KINDRED provides general educational information and community support. It does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns. This community is not an emergency service. If you are in immediate danger, contact your local emergency services.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kindred. Together, in our own ways. Student project, University of Baguio HUMCOM1.</span>
+        <ul>
+          <li><a href="guidelines.html#privacy">Privacy</a></li>
+          <li><a href="guidelines.html#terms">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
